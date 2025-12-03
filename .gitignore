@@ -1,0 +1,7 @@
+*.mp4
+*.safetensors
+input/
+input/video/
+models/
+models/llava-video/
+*.pyc
